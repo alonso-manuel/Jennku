@@ -27,8 +27,8 @@ No se copia. Sirve como referencia de **qué ofrece el rubro**. La idea es hacer
 
 ## Decisiones tomadas
 - **Stack:** Astro (estático), sin frameworks de UI ni Tailwind; CSS con scope por componente.
-- **Hosting:** Netlify (gratis), con el dominio de pruebas comprado en Spaceship. La versión final irá en el dominio propio del cliente.
-- **SEO:** las demos en el dominio de pruebas deben llevar `noindex` (ver pendientes). El sitio final sí se indexa.
+- **Hosting:** Netlify (gratis), con el dominio propio del cliente `enfibrart.com.pe` (registrado en la RCP / Punto.pe).
+- **SEO:** el sitio final se indexa. Las demos en el dominio de pruebas deben llevar `noindex`.
 - **Dirección visual:** galería o taller de arte con fondo oscuro cálido, para que resalten los colores de las piezas.
   - Colores (negro y oro, elegida en la comparación de paletas): tinta `#0c0a09`, hueso `#faf9f6`, oro `#ca8a04` (acento y botón principal, con texto oscuro: contraste 6,7), resina `#e0b75a` (detalle). Reemplaza a la paleta anterior con rojo laca `#c8452c`, cuyo botón no llegaba al contraste mínimo.
   - Tipografía: Cormorant (títulos, serif clásica a juego con el wordmark) y Manrope (texto)
@@ -60,10 +60,10 @@ Todo está centralizado en `src/data/site.ts` y marcado con `// FICTICIO`:
 - [ ] Confirmar con el cliente títulos y datos de las 6 obras de la Sala
 - [ ] Fotos del taller y del equipo (sección "El taller", hoy con placeholders)
 - [ ] Datos de contacto reales y redes
-- [x] `noindex` mientras viva en el dominio de pruebas (cabecera en `netlify.toml`; quitarla en el dominio final)
+- [x] `noindex` mientras vivía en el dominio de pruebas (quitado al pasar a `enfibrart.com.pe`)
 - [x] Logo vectorial: busto y nombre sacados del PDF del diseñador (`public/brand/*.svg`)
 - [x] Imagen para compartir (1200×630, `og.jpg`): provisional, con el busto
-- [ ] Deploy en Netlify y conexión del dominio de Spaceship
+- [ ] Deploy en Netlify y conexión de `enfibrart.com.pe` (nameservers de Netlify en la RCP)
 - [ ] La IA le agregó a la figura una cola que no tiene la obra real (cuelga bajo la base): decidir si se recorta
 - [ ] El escaneo del busto tiene reflejos claros en la mejilla y la oreja; si se repite, usar luz más difusa
 - [ ] Visor 3D de proyectos en la galería cuando haya modelos (.glb) o escaneos de las piezas

@@ -5,9 +5,9 @@ export const site = {
   tagline: 'Esculturas en fibra de vidrio, resina y látex',
   description:
     'Taller de escultores formados en Bellas Artes del Perú. Creamos esculturas, bustos, monumentos, dummies publicitarios y letras 3D en fibra de vidrio, resina y látex, a cualquier escala y con envíos a todo el país.',
-  url: 'https://enfibrart.pe', // FICTICIO
-  whatsapp: '51900000000', // FICTICIO: solo dígitos, con código de país
-  phoneDisplay: '+51 900 000 000', // FICTICIO
+  url: 'https://enfibrart.com.pe',
+  whatsapp: '51917307977', // solo dígitos, con código de país
+  phoneDisplay: '+51 917 307 977',
   email: 'hola@enfibrart.pe', // FICTICIO
   address: 'Lima, Perú', // FICTICIO
   hours: 'Lun a Sáb · 9:00 a 18:00', // FICTICIO

@@ -6,13 +6,6 @@
 [build.environment]
   NODE_VERSION = "22"
 
-# DEMO EN DOMINIO DE PRUEBAS: que los buscadores no indexen el sitio.
-# Quitar este bloque cuando el sitio pase al dominio final del cliente.
-[[headers]]
-  for = "/*"
-  [headers.values]
-    X-Robots-Tag = "noindex, nofollow"
-
 # Modelos 3D, fotos y videos casi no cambian: el navegador puede guardarlos una semana
 [[headers]]
   for = "/modelos/*"
