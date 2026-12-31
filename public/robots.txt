@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://enfibrart.com.pe/sitemap-index.xml
